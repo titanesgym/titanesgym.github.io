@@ -1,0 +1,1 @@
+{"name": "Admin Titanes Gym", "short_name": "Admin Titanes", "start_url": "/admin/", "scope": "/admin/", "display": "standalone", "background_color": "#10151c", "theme_color": "#10151c", "lang": "es", "icons": [{"src": "/admin/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/admin/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
