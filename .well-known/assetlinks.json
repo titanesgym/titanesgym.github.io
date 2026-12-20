@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.titanesgym.cliente",
+      "sha256_cert_fingerprints": ["FA:20:E2:07:ED:8E:45:89:25:FE:99:B6:63:EE:9A:91:2E:7E:FC:9F:C2:14:1C:0C:04:CE:2E:F4:F5:7A:02:C5"]
+    }
+  }
+]
