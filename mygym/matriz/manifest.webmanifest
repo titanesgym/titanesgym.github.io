@@ -1,0 +1,1 @@
+{"name": "My Gym Matriz", "short_name": "Matriz", "start_url": "/mygym/matriz/", "scope": "/mygym/matriz/", "display": "standalone", "background_color": "#0a0d11", "theme_color": "#0a0d11", "lang": "es", "icons": [{"src": "/mygym/matriz/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/mygym/matriz/icon-512.png", "sizes": "512x512", "type": "image/png"}]}

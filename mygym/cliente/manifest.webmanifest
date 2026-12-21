@@ -1,0 +1,1 @@
+{"name": "My Gym", "short_name": "My Gym", "start_url": "/mygym/cliente/", "scope": "/mygym/cliente/", "display": "standalone", "background_color": "#0a0d11", "theme_color": "#0a0d11", "lang": "es", "icons": [{"src": "/mygym/cliente/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/mygym/cliente/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
